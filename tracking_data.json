@@ -1,0 +1,107 @@
+{
+  "clicks": [
+    {
+      "id": "597dcec3-5d17-4f3e-b869-1a4690bdeda7",
+      "link_id": "514a5ff9",
+      "link_name": "teste",
+      "ip": "127.0.0.1",
+      "timestamp": "2025-09-06T20:47:44.902426",
+      "geo_info": {
+        "country": "Desconhecido",
+        "region": "Desconhecido",
+        "city": "Desconhecido",
+        "isp": "Desconhecido",
+        "lat": 0,
+        "lon": 0
+      },
+      "device_info": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+        "device_type": "Desktop",
+        "browser": "Chrome",
+        "os": "Windows"
+      },
+      "referer": ""
+    },
+    {
+      "id": "284bd369-5b30-4ce2-913c-dc8bc0aa5576",
+      "link_id": "514a5ff9",
+      "link_name": "teste",
+      "ip": "127.0.0.1",
+      "timestamp": "2025-09-06T20:47:47.374268",
+      "geo_info": {
+        "country": "Desconhecido",
+        "region": "Desconhecido",
+        "city": "Desconhecido",
+        "isp": "Desconhecido",
+        "lat": 0,
+        "lon": 0
+      },
+      "device_info": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+        "device_type": "Desktop",
+        "browser": "Chrome",
+        "os": "Windows"
+      },
+      "referer": ""
+    },
+    {
+      "id": "b6cc4a3f-033a-401b-bcfc-132c2da79e03",
+      "link_id": "01f6d82f",
+      "link_name": "teste",
+      "ip": "191.57.14.182",
+      "timestamp": "2025-09-06T20:51:49.608937",
+      "geo_info": {
+        "country": "Brazil",
+        "region": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "isp": "Claro S.A.",
+        "lat": -22.9072,
+        "lon": -43.1883,
+        "timezone": "America/Sao_Paulo"
+      },
+      "device_info": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+        "device_type": "Desktop",
+        "browser": "Chrome",
+        "os": "Windows"
+      },
+      "referer": ""
+    },
+    {
+      "id": "39a3586d-6cca-458a-a4f8-c2e7d429d1fd",
+      "link_id": "eb98c209",
+      "link_name": "teste",
+      "ip": "191.57.14.182",
+      "timestamp": "2025-09-06T20:55:40.507693",
+      "geo_info": {
+        "country": "Brazil",
+        "region": "Rio de Janeiro",
+        "city": "Rio de Janeiro",
+        "district": "",
+        "zip": "22790",
+        "isp": "Claro S.A.",
+        "lat": -22.9072,
+        "lon": -43.1883,
+        "timezone": "America/Sao_Paulo",
+        "accuracy": "Alta - Dados consistentes",
+        "sources": [
+          "ip-api.com",
+          "ipinfo.io"
+        ],
+        "alternative_cities": [
+          "Rio de Janeiro"
+        ],
+        "alternative_regions": [
+          "Rio de Janeiro"
+        ]
+      },
+      "device_info": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+        "device_type": "Desktop",
+        "browser": "Chrome",
+        "os": "Windows"
+      },
+      "referer": ""
+    }
+  ]
+}
